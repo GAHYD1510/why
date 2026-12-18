@@ -1,28 +1,83 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Find your companion</title>
-    <link rel="stylesheet" href="find_your_companion.css" />
-  </head>
-  <body>
-    <nav class="navbar">
-      <div class="brand">
-        <img src="logo.png" alt="Pet logo" />
-        <h2>Adopt a Pet</h2>
-      </div>
 
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-      </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Companion | Adopt a Pet</title>
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="find_your_companion.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="brand">
+            <img src="logo.png" alt="Pet Logo" width="50">
+            <h2>Adopt a Pet</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="find_your_companion.html" class="active">Find a Pet</a>
+            <a href="about.html">About</a>
+        </div>
     </nav>
-    <div>
-      <a href="cat.html" class="FYC">Find a Cat</a>
-    </div>
-    <div>
-      <a href="dog.html" class="FYD">Find a Dog</a>
-    </div>
-  </body>
+
+    <!-- Main Section -->
+    <main class="pet-options">
+
+        <h1>Find Your Perfect Companion!</h1>
+
+        <p>
+            Every pet deserves a loving home.
+            Choose your favourite companion and begin
+            your journey of love and happiness.
+        </p>
+
+        <!-- Cat Section -->
+        <section>
+            <img src="cat.jpg" alt="Cute Cat" width="220">
+
+            <h2>Adopt a Cat</h2>
+
+            <p>
+                Looking for a cute, playful and loving friend?
+                A cat might be the perfect companion for you!
+            </p>
+
+            <a href="Cat.html" class="FYC">Explore Cats</a>
+        </section>
+
+        <hr>
+
+        <!-- Dog Section -->
+        <section>
+            <img src="dog.jpg" alt="Cute Dog" width="220">
+
+            <h2>Adopt a Dog</h2>
+
+            <p>
+                Want a loyal and energetic friend?
+                Bring home a dog and fill your life with happiness!
+            </p>
+
+            <a href="dog.html" class="FYD">Explore Dogs</a>
+        </section>
+
+        <h2>Give Them a Home, Give Them Love ❤️</h2>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Have questions? Contact us:</p>
+        <a href="mailto:Adoptly41@gmail.com">
+            Adoptly41@gmail.com
+        </a>
+        <p>&copy; 2026 Adopt a Pet. All Rights Reserved.</p>
+    </footer>
+
+</body>
 </html>
